@@ -25,3 +25,6 @@ This game is when we press the GO button the bottle will spin randomly and stop 
 then the button changes to reset.We reset the game to keep the bottle in the original postion.
 
 ![](https://github.com/sindhumudireddy16/LabAssignment6/blob/master/Documentation/spinthe%20bottle%20outputs/1.PNG)
+
+![](https://github.com/sindhumudireddy16/LabAssignment6/blob/master/Documentation/spinthe%20bottle%20outputs/2.PNG)
+

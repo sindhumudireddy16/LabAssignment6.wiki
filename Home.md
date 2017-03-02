@@ -28,3 +28,4 @@ then the button changes to reset.We reset the game to keep the bottle in the ori
 
 ![](https://github.com/sindhumudireddy16/LabAssignment6/blob/master/Documentation/spinthe%20bottle%20outputs/2.PNG)
 
+![](https://github.com/sindhumudireddy16/LabAssignment6/blob/master/Documentation/spinthe%20bottle%20outputs/3.PNG)

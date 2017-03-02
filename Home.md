@@ -24,3 +24,4 @@ The main Objective of this application is to find the treasure in the space of 3
 This game is when we press the GO button the bottle will spin randomly and stop at any particular direction.
 then the button changes to reset.We reset the game to keep the bottle in the original postion.
 
+![](https://github.com/sindhumudireddy16/LabAssignment6/blob/master/Documentation/spinthe%20bottle%20outputs/1.PNG)
